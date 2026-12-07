@@ -1,0 +1,22 @@
+# PyFlow pipeline configuration
+pipeline:
+  name: pyflow_etl
+  log_level: INFO
+  log_file: logs/pyflow.log
+
+extract:
+  supported_formats:
+    - csv
+    - xlsx
+    - parquet
+    - json
+  chunk_size: 10000
+
+transform:
+  drop_duplicates: true
+  handle_missing: drop
+
+load:
+  db_path: data/pyflow.db
+  table_name: etl_records
+  if_exists: replace

@@ -1,0 +1,54 @@
+[
+  {
+    "date": "2020-03-01",
+    "location": {
+      "region": "New York",
+      "country": "US",
+      "fips": "36"
+    },
+    "metrics": {
+      "cases": 1,
+      "deaths": 0
+    },
+    "tags": ["early", "northeast"]
+  },
+  {
+    "date": "2020-03-02",
+    "location": {
+      "region": "California",
+      "country": "US",
+      "fips": "06"
+    },
+    "metrics": {
+      "cases": 6,
+      "deaths": 0
+    },
+    "tags": ["early", "west"]
+  },
+  {
+    "date": "2020-03-03",
+    "location": {
+      "region": "Texas",
+      "country": "US",
+      "fips": "48"
+    },
+    "metrics": {
+      "cases": 2,
+      "deaths": 0
+    },
+    "tags": ["early", "south"]
+  },
+  {
+    "date": "2020-03-04",
+    "location": {
+      "region": "Washington",
+      "country": "US",
+      "fips": "53"
+    },
+    "metrics": {
+      "cases": 39,
+      "deaths": 10
+    },
+    "tags": ["early", "northwest"]
+  }
+]
